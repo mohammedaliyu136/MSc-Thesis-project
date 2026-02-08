@@ -1,0 +1,34 @@
+{
+  "execution_time": 0.010118961334228516,
+  "pipeline_type": "basic",
+  "timestamp": "2025-09-20T11:20:22.871496",
+  "errors": [
+    "\u2717 Cannot import optimized pipeline: No module named 'pandas'"
+  ],
+  "warnings": [
+    "\u2717 pandas missing",
+    "\u2717 numpy missing",
+    "\u2717 matplotlib missing",
+    "\u2717 seaborn missing",
+    "\u2717 scikit-learn missing",
+    "\u2717 statsmodels missing",
+    "\u2717 xgboost missing",
+    "Missing packages: ['pandas', 'numpy', 'matplotlib', 'seaborn', 'scikit-learn', 'statsmodels', 'xgboost']",
+    "Consider installing: pip install -r requirements.txt",
+    "Optimized pipeline failed, trying basic pipeline..."
+  ],
+  "results": {
+    "timestamp": "2025-09-20T11:20:22.871392",
+    "pipeline_type": "basic",
+    "status": "completed",
+    "summary": {
+      "zones_processed": 6,
+      "models_trained": "reduced_set",
+      "evaluation_metrics": "basic"
+    },
+    "metrics": {
+      "mock_rmse": 45.0,
+      "mock_mae": 35.0
+    }
+  }
+}

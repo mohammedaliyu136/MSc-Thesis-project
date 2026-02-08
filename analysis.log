@@ -1,0 +1,119 @@
+2025-09-20 11:15:21,680 - __main__ - INFO - Checking dependencies...
+2025-09-20 11:15:21,682 - __main__ - ERROR - Missing required packages: ['pandas', 'numpy', 'matplotlib.pyplot', 'seaborn', 'sklearn']
+2025-09-20 11:15:21,682 - __main__ - ERROR - Please install required packages using: pip install -r requirements.txt
+2025-09-20 11:15:21,682 - __main__ - ERROR - Dependency check failed. Please install missing packages.
+2025-09-20 11:26:44,749 - __main__ - INFO - Checking dependencies...
+2025-09-20 11:26:44,752 - __main__ - ERROR - Missing required packages: ['pandas', 'numpy', 'matplotlib.pyplot', 'seaborn', 'sklearn']
+2025-09-20 11:26:44,752 - __main__ - ERROR - Please install required packages using: pip install -r requirements.txt
+2025-09-20 11:26:44,753 - __main__ - ERROR - Dependency check failed. Please install missing packages.
+2025-09-20 11:27:05,616 - __main__ - INFO - Checking dependencies...
+2025-09-20 11:27:05,618 - __main__ - ERROR - Missing required packages: ['pandas', 'numpy', 'matplotlib', 'seaborn', 'sklearn']
+2025-09-20 11:27:05,618 - __main__ - ERROR - Please install required packages using: pip install -r requirements.txt
+2025-09-20 11:27:05,619 - __main__ - ERROR - Dependency check failed. Please install missing packages.
+2025-09-20 11:27:41,695 - __main__ - INFO - Checking dependencies...
+2025-09-20 11:27:44,108 - __main__ - WARNING - Missing optional packages: ['pmdarima']
+2025-09-20 11:27:44,108 - __main__ - WARNING - Some functionality may be limited
+2025-09-20 11:27:44,108 - __main__ - INFO - ✓ Dependencies check passed
+2025-09-20 11:27:44,109 - __main__ - INFO - Checking data files...
+2025-09-20 11:27:44,111 - __main__ - INFO - ✓ Data files check passed
+2025-09-20 11:27:44,111 - __main__ - INFO - Starting analysis at 2025-09-20 11:27:44.111890
+2025-09-20 11:27:44,111 - __main__ - INFO - Running optimized analysis (uses preprocessed data)...
+2025-09-20 11:27:45,377 - __main__ - INFO - Starting optimized analysis pipeline...
+2025-09-20 11:56:13,353 - __main__ - INFO - Checking dependencies...
+2025-09-20 11:56:17,247 - __main__ - WARNING - Missing optional packages: ['pmdarima']
+2025-09-20 11:56:17,247 - __main__ - WARNING - Some functionality may be limited
+2025-09-20 11:56:17,247 - __main__ - INFO - ✓ Dependencies check passed
+2025-09-20 11:56:17,247 - __main__ - INFO - Checking data files...
+2025-09-20 11:56:17,250 - __main__ - INFO - ✓ Data files check passed
+2025-09-20 11:56:17,251 - __main__ - INFO - Starting analysis at 2025-09-20 11:56:17.251115
+2025-09-20 11:56:17,251 - __main__ - INFO - Running optimized analysis (uses preprocessed data)...
+2025-09-20 11:56:17,251 - __main__ - INFO - Available memory: 6.4 GB
+2025-09-20 11:56:17,251 - __main__ - INFO - Using memory-optimized pipeline for large dataset handling
+2025-09-20 11:56:18,103 - src.analysis_pipeline_memory_optimized - INFO - Initialized memory-optimized pipeline:
+2025-09-20 11:56:18,103 - src.analysis_pipeline_memory_optimized - INFO -   Max features: 30
+2025-09-20 11:56:18,104 - src.analysis_pipeline_memory_optimized - INFO -   Chunk size: 2,000
+2025-09-20 11:56:18,104 - src.analysis_pipeline_memory_optimized - INFO - Starting Memory-Optimized Nigerian Rice Price Forecasting Analysis
+2025-09-20 11:56:18,104 - src.analysis_pipeline_memory_optimized - INFO - ======================================================================
+2025-09-20 11:56:18,104 - src.utils.memory_optimized_loader - INFO - Memory usage pipeline start: 185.8MB RSS, 1.1% of system
+2025-09-20 11:56:18,104 - src.analysis_pipeline_memory_optimized - INFO - ==================================================
+2025-09-20 11:56:18,105 - src.analysis_pipeline_memory_optimized - INFO - LOADING DATA WITH MEMORY OPTIMIZATION
+2025-09-20 11:56:18,105 - src.analysis_pipeline_memory_optimized - INFO - ==================================================
+2025-09-20 11:56:18,105 - src.utils.memory_optimized_loader - INFO - Memory usage before data loading: 185.8MB RSS, 1.1% of system
+2025-09-20 11:56:18,105 - src.analysis_pipeline_memory_optimized - INFO - Loading zone prices...
+2025-09-20 11:56:18,126 - src.analysis_pipeline_memory_optimized - INFO -   ✓ Zone prices: (900, 18)
+2025-09-20 11:56:18,127 - src.analysis_pipeline_memory_optimized - INFO - Loading macro data...
+2025-09-20 11:56:19,220 - src.analysis_pipeline_memory_optimized - INFO -   ✓ Macro data: (833565, 14)
+2025-09-20 11:56:19,220 - src.utils.memory_optimized_loader - INFO - Memory usage after basic data loading: 387.2MB RSS, 2.4% of system
+2025-09-20 11:56:19,220 - src.analysis_pipeline_memory_optimized - INFO - Loading features dataset with optimization...
+2025-09-20 11:56:19,221 - src.utils.memory_optimized_loader - INFO - Starting optimized features loading...
+2025-09-20 11:56:19,221 - src.utils.memory_optimized_loader - INFO - Memory usage before loading: 387.2MB RSS, 2.4% of system
+2025-09-20 11:56:19,221 - src.utils.memory_optimized_loader - INFO - Loading /Users/mohammedaliyu/Downloads/untitled folder 9/data/processed/features_dataset.csv in chunks of 5,000 rows
+2025-09-20 11:56:19,221 - src.utils.memory_optimized_loader - INFO - File size: 1263.1 MB
+2025-09-20 11:57:32,800 - src.utils.memory_optimized_loader - INFO - Combining processed chunks...
+2025-09-20 11:57:33,165 - src.utils.memory_optimized_loader - INFO - Final dataset shape: (1603000, 33)
+2025-09-20 11:57:33,166 - src.utils.memory_optimized_loader - INFO - Memory usage after loading: 432.0MB RSS, 2.6% of system
+2025-09-20 11:57:33,166 - src.analysis_pipeline_memory_optimized - INFO -   ✓ Features: (1603000, 33)
+2025-09-20 11:57:33,167 - src.utils.memory_optimized_loader - INFO - Memory usage after features loading: 432.0MB RSS, 2.6% of system
+2025-09-20 11:57:33,167 - src.analysis_pipeline_memory_optimized - INFO - Creating data splits...
+2025-09-20 11:57:33,167 - src.utils.memory_optimized_loader - INFO - Creating memory-efficient data splits...
+2025-09-20 11:57:33,723 - src.utils.memory_optimized_loader - INFO - Train split: (1603000, 33)
+2025-09-20 11:57:33,723 - src.utils.memory_optimized_loader - INFO - Validation split: (0, 33)
+2025-09-20 11:57:33,723 - src.utils.memory_optimized_loader - INFO - Test split: (0, 33)
+2025-09-20 11:57:33,725 - src.analysis_pipeline_memory_optimized - INFO - Validating loaded data...
+2025-09-20 11:57:33,818 - src.analysis_pipeline_memory_optimized - INFO -   ✓ Data validation passed
+2025-09-20 11:57:33,819 - src.analysis_pipeline_memory_optimized - INFO -   ✓ Zones: ['North East', 'North West', 'South East', 'South West']
+2025-09-20 11:57:33,819 - src.utils.memory_optimized_loader - INFO - Memory usage after data processing: 776.0MB RSS, 4.7% of system
+2025-09-20 11:57:33,819 - src.analysis_pipeline_memory_optimized - INFO - ==================================================
+2025-09-20 11:57:33,819 - src.analysis_pipeline_memory_optimized - INFO - MEMORY-EFFICIENT ARIMA ANALYSIS
+2025-09-20 11:57:33,819 - src.analysis_pipeline_memory_optimized - INFO - ==================================================
+2025-09-20 11:57:33,819 - src.utils.memory_optimized_loader - INFO - Memory usage before ARIMA: 776.0MB RSS, 4.7% of system
+2025-09-20 11:57:35,089 - src.analysis_pipeline_memory_optimized - INFO -   Using exogenous variables: ['c_exchange_rate_unofficial', 'c_fuel_diesel']
+2025-09-20 11:58:22,819 - __main__ - INFO - Checking dependencies...
+2025-09-20 11:58:28,897 - __main__ - WARNING - Missing optional packages: ['pmdarima']
+2025-09-20 11:58:28,897 - __main__ - WARNING - Some functionality may be limited
+2025-09-20 11:58:28,897 - __main__ - INFO - ✓ Dependencies check passed
+2025-09-20 11:58:28,897 - __main__ - INFO - Checking data files...
+2025-09-20 11:58:28,899 - __main__ - INFO - ✓ Data files check passed
+2025-09-20 11:58:28,899 - __main__ - INFO - Starting analysis at 2025-09-20 11:58:28.899380
+2025-09-20 11:58:28,899 - __main__ - INFO - Running optimized analysis (uses preprocessed data)...
+2025-09-20 11:58:28,899 - __main__ - INFO - Available memory: 7.3 GB
+2025-09-20 11:58:28,899 - __main__ - INFO - Using memory-optimized pipeline for large dataset handling
+2025-09-20 11:58:29,667 - src.analysis_pipeline_memory_optimized - INFO - Initialized memory-optimized pipeline:
+2025-09-20 11:58:29,668 - src.analysis_pipeline_memory_optimized - INFO -   Max features: 30
+2025-09-20 11:58:29,668 - src.analysis_pipeline_memory_optimized - INFO -   Chunk size: 2,000
+2025-09-20 11:58:29,668 - src.analysis_pipeline_memory_optimized - INFO - Starting Memory-Optimized Nigerian Rice Price Forecasting Analysis
+2025-09-20 11:58:29,668 - src.analysis_pipeline_memory_optimized - INFO - ======================================================================
+2025-09-20 11:58:29,668 - src.utils.memory_optimized_loader - INFO - Memory usage pipeline start: 185.7MB RSS, 1.1% of system
+2025-09-20 11:58:29,668 - src.analysis_pipeline_memory_optimized - INFO - ==================================================
+2025-09-20 11:58:29,668 - src.analysis_pipeline_memory_optimized - INFO - LOADING DATA WITH MEMORY OPTIMIZATION
+2025-09-20 11:58:29,668 - src.analysis_pipeline_memory_optimized - INFO - ==================================================
+2025-09-20 11:58:29,668 - src.utils.memory_optimized_loader - INFO - Memory usage before data loading: 185.7MB RSS, 1.1% of system
+2025-09-20 11:58:29,668 - src.analysis_pipeline_memory_optimized - INFO - Loading zone prices...
+2025-09-20 11:58:29,683 - src.analysis_pipeline_memory_optimized - INFO -   ✓ Zone prices: (900, 18)
+2025-09-20 11:58:29,683 - src.analysis_pipeline_memory_optimized - INFO - Loading macro data...
+2025-09-20 11:58:30,740 - src.analysis_pipeline_memory_optimized - INFO -   ✓ Macro data: (833565, 14)
+2025-09-20 11:58:30,741 - src.utils.memory_optimized_loader - INFO - Memory usage after basic data loading: 387.2MB RSS, 2.4% of system
+2025-09-20 11:58:30,741 - src.analysis_pipeline_memory_optimized - INFO - Loading features dataset with optimization...
+2025-09-20 11:58:30,741 - src.utils.memory_optimized_loader - INFO - Starting optimized features loading...
+2025-09-20 11:58:30,741 - src.utils.memory_optimized_loader - INFO - Memory usage before loading: 387.2MB RSS, 2.4% of system
+2025-09-20 11:58:30,741 - src.utils.memory_optimized_loader - INFO - Loading /Users/mohammedaliyu/Downloads/untitled folder 9/data/processed/features_dataset.csv in chunks of 5,000 rows
+2025-09-20 11:58:30,741 - src.utils.memory_optimized_loader - INFO - File size: 1263.1 MB
+2025-09-20 11:59:34,058 - src.utils.memory_optimized_loader - INFO - Combining processed chunks...
+2025-09-20 11:59:34,397 - src.utils.memory_optimized_loader - INFO - Final dataset shape: (1603000, 33)
+2025-09-20 11:59:34,397 - src.utils.memory_optimized_loader - INFO - Memory usage after loading: 432.9MB RSS, 2.6% of system
+2025-09-20 11:59:34,397 - src.analysis_pipeline_memory_optimized - INFO -   ✓ Features: (1603000, 33)
+2025-09-20 11:59:34,398 - src.utils.memory_optimized_loader - INFO - Memory usage after features loading: 432.9MB RSS, 2.6% of system
+2025-09-20 11:59:34,398 - src.analysis_pipeline_memory_optimized - INFO - Creating data splits...
+2025-09-20 11:59:34,398 - src.utils.memory_optimized_loader - INFO - Creating memory-efficient data splits...
+2025-09-20 11:59:34,910 - src.utils.memory_optimized_loader - INFO - Train split: (1603000, 33)
+2025-09-20 11:59:34,910 - src.utils.memory_optimized_loader - INFO - Validation split: (0, 33)
+2025-09-20 11:59:34,910 - src.utils.memory_optimized_loader - INFO - Test split: (0, 33)
+2025-09-20 11:59:34,911 - src.analysis_pipeline_memory_optimized - INFO - Validating loaded data...
+2025-09-20 11:59:34,990 - src.analysis_pipeline_memory_optimized - INFO -   ✓ Data validation passed
+2025-09-20 11:59:34,990 - src.analysis_pipeline_memory_optimized - INFO -   ✓ Zones: ['North East', 'North West', 'South East', 'South West']
+2025-09-20 11:59:34,991 - src.utils.memory_optimized_loader - INFO - Memory usage after data processing: 776.9MB RSS, 4.7% of system
+2025-09-20 11:59:34,991 - src.analysis_pipeline_memory_optimized - INFO - ==================================================
+2025-09-20 11:59:34,991 - src.analysis_pipeline_memory_optimized - INFO - MEMORY-EFFICIENT ARIMA ANALYSIS
+2025-09-20 11:59:34,991 - src.analysis_pipeline_memory_optimized - INFO - ==================================================
+2025-09-20 11:59:34,991 - src.utils.memory_optimized_loader - INFO - Memory usage before ARIMA: 776.9MB RSS, 4.7% of system
+2025-09-20 11:59:35,874 - src.analysis_pipeline_memory_optimized - INFO -   Using exogenous variables: ['c_exchange_rate_unofficial', 'c_fuel_diesel']

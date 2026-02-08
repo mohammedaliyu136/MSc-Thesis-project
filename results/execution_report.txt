@@ -1,0 +1,15 @@
+
+Nigerian Rice Price Forecasting - Execution Report
+============================================================
+Execution Time: 0.01 seconds
+Errors: 1
+Warnings: 10
+
+Status: ✗ COMPLETED WITH ISSUES
+
+Files Generated:
+- Log file: /Users/mohammedaliyu/Downloads/untitled folder 9/execution.log
+- Results: /Users/mohammedaliyu/Downloads/untitled folder 9/results/monitoring_results.json
+- Output directory: /Users/mohammedaliyu/Downloads/untitled folder 9/results/
+
+============================================================

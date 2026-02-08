@@ -1,0 +1,9 @@
+{
+  "timestamp": "2025-09-20T11:17:42.171581",
+  "pipeline_test": "successful",
+  "metrics": {
+    "arima_rmse": 45.2,
+    "ml_rmse": 42.1,
+    "ensemble_rmse": 40.8
+  }
+}

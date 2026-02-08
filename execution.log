@@ -1,0 +1,59 @@
+[2025-09-20 11:20:22] INFO: Checking dependencies...
+[2025-09-20 11:20:22] WARNING: ✗ pandas missing
+[2025-09-20 11:20:22] WARNING: ✗ numpy missing
+[2025-09-20 11:20:22] WARNING: ✗ matplotlib missing
+[2025-09-20 11:20:22] WARNING: ✗ seaborn missing
+[2025-09-20 11:20:22] WARNING: ✗ scikit-learn missing
+[2025-09-20 11:20:22] WARNING: ✗ statsmodels missing
+[2025-09-20 11:20:22] WARNING: ✗ xgboost missing
+[2025-09-20 11:20:22] WARNING: Missing packages: ['pandas', 'numpy', 'matplotlib', 'seaborn', 'scikit-learn', 'statsmodels', 'xgboost']
+[2025-09-20 11:20:22] WARNING: Consider installing: pip install -r requirements.txt
+[2025-09-20 11:20:22] INFO: Checking data files...
+[2025-09-20 11:20:22] INFO: ✓ data/raw/food_price_data2.csv (13,233,306 bytes)
+[2025-09-20 11:20:22] INFO: ✓ data/raw/filtered_exchange_rate_df.csv (688,397 bytes)
+[2025-09-20 11:20:22] INFO: ✓ data/raw/filtered_energy.csv (1,475,816 bytes)
+[2025-09-20 11:20:22] INFO: ✓ data/processed/zone_rice_prices.csv (102,979 bytes)
+[2025-09-20 11:20:22] INFO: ✓ data/processed/macro_data.csv (49,278,542 bytes)
+[2025-09-20 11:20:22] INFO: ✓ data/processed/features_dataset.csv (1,324,451,748 bytes)
+[2025-09-20 11:20:22] INFO: Preparing output directories...
+[2025-09-20 11:20:22] INFO: ✓ results ready
+[2025-09-20 11:20:22] INFO: ✓ results/models ready
+[2025-09-20 11:20:22] INFO: ✓ results/models/arima ready
+[2025-09-20 11:20:22] INFO: ✓ results/models/ml ready
+[2025-09-20 11:20:22] INFO: ✓ results/visualizations ready
+[2025-09-20 11:20:22] INFO: ✓ results/metrics ready
+[2025-09-20 11:20:22] INFO: Starting pipeline execution...
+[2025-09-20 11:20:22] INFO: Attempting optimized pipeline...
+[2025-09-20 11:20:22] ERROR: ✗ Cannot import optimized pipeline: No module named 'pandas'
+[2025-09-20 11:20:22] WARNING: Optimized pipeline failed, trying basic pipeline...
+[2025-09-20 11:20:22] INFO: Attempting basic pipeline...
+[2025-09-20 11:20:22] INFO: Results saved to /Users/mohammedaliyu/Downloads/untitled folder 9/results/monitoring_results.json
+[2025-09-20 11:20:22] INFO: ✓ Basic pipeline simulation completed
+[2025-09-20 11:20:22] INFO: Generating execution report...
+[2025-09-20 11:29:32] INFO: Checking dependencies...
+[2025-09-20 11:29:33] INFO: ✓ pandas available
+[2025-09-20 11:29:33] INFO: ✓ numpy available
+[2025-09-20 11:29:33] INFO: ✓ matplotlib available
+[2025-09-20 11:29:36] INFO: ✓ seaborn available
+[2025-09-20 11:29:36] WARNING: ✗ scikit-learn missing
+[2025-09-20 11:29:36] INFO: ✓ statsmodels available
+[2025-09-20 11:29:37] INFO: ✓ xgboost available
+[2025-09-20 11:29:37] WARNING: Missing packages: ['scikit-learn']
+[2025-09-20 11:29:37] WARNING: Consider installing: pip install -r requirements.txt
+[2025-09-20 11:29:37] INFO: Checking data files...
+[2025-09-20 11:29:37] INFO: ✓ data/raw/food_price_data2.csv (13,233,306 bytes)
+[2025-09-20 11:29:37] INFO: ✓ data/raw/filtered_exchange_rate_df.csv (688,397 bytes)
+[2025-09-20 11:29:37] INFO: ✓ data/raw/filtered_energy.csv (1,475,816 bytes)
+[2025-09-20 11:29:37] INFO: ✓ data/processed/zone_rice_prices.csv (102,979 bytes)
+[2025-09-20 11:29:37] INFO: ✓ data/processed/macro_data.csv (49,278,542 bytes)
+[2025-09-20 11:29:37] INFO: ✓ data/processed/features_dataset.csv (1,324,451,748 bytes)
+[2025-09-20 11:29:37] INFO: Preparing output directories...
+[2025-09-20 11:29:37] INFO: ✓ results ready
+[2025-09-20 11:29:37] INFO: ✓ results/models ready
+[2025-09-20 11:29:37] INFO: ✓ results/models/arima ready
+[2025-09-20 11:29:37] INFO: ✓ results/models/ml ready
+[2025-09-20 11:29:37] INFO: ✓ results/visualizations ready
+[2025-09-20 11:29:37] INFO: ✓ results/metrics ready
+[2025-09-20 11:29:37] INFO: Starting pipeline execution...
+[2025-09-20 11:29:37] INFO: Attempting optimized pipeline...
+[2025-09-20 11:29:38] INFO: ✓ Optimized pipeline imported successfully

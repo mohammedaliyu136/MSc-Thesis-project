@@ -1,0 +1,43 @@
+{
+  "timestamp": "2025-09-20T11:39:12.527281",
+  "analysis_type": "quick_sample",
+  "data_summary": {
+    "zones_processed": 4,
+    "total_observations": 900,
+    "date_range": [
+      "2007-01-01",
+      "2025-09-01"
+    ],
+    "features_available": 100
+  },
+  "zone_statistics": {
+    "count": {
+      "North East": 225,
+      "North West": 225,
+      "South East": 225,
+      "South West": 225
+    },
+    "mean": {
+      "North East": 1464.84,
+      "North West": 1358.02,
+      "South East": 1287.11,
+      "South West": 1404.69
+    },
+    "std": {
+      "North East": 1315.02,
+      "North West": 1222.0,
+      "South East": 1178.36,
+      "South West": 1191.04
+    }
+  },
+  "sample_metrics": {
+    "mean_price_overall": 1378.6642331018516,
+    "price_volatility": 1227.4429133171832,
+    "zones_analyzed": [
+      "North East",
+      "North West",
+      "South East",
+      "South West"
+    ]
+  }
+}
